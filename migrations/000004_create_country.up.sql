@@ -1,0 +1,6 @@
+CREATE SCHEMA IF NOT EXISTS registry;
+
+CREATE TABLE IF NOT EXISTS registry.country (
+    id UUID PRIMARY KEY,
+    name TEXT NOT NULL
+);
